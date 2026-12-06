@@ -78,5 +78,5 @@ Logo, dosya bilgisi, paydaş adı; kalem bazlı pay ve brüt tutar; kendisine d�
 - Banka ödeme listesi: paydaş, TC, IBAN, net tutar.
 
 ## 7. Sıradaki Adımlar
-1. Hesap akışı için örnek senaryo ile test verisi hazırlanacak.
+1. Hesap akışı örnek senaryo ile denendi (`ornek/senaryo.py`): kontrol toplamı tuttu. Kabuller: sıra = masraf, tapu harcı, onama, veraset, sonra icra; kuruş farkı en küçük paya.
 2. Teknoloji kesinleştirilip kodlamaya geçilecek.
