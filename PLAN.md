@@ -41,7 +41,29 @@ Durum: Planlama tamamlandı, kodlama başlamadı.
 - Nihai çıktı PDF: sağ üstte MT logosu, sağ altta satış memuru imzası (son satırdan iki satır aşağıda). Logo ve imza sayfaya gömülür, düzenleme kilitlenir.
 - Word: imzasız taslak (Word'de silinmezlik garanti edilemez).
 
-## 6. Sıradaki Adımlar
-1. Cetvel ve ekran taslakları (örnek şablon yoksa birlikte tasarlanacak).
-2. Metin kalıpları (icra yazısı, antet) netleştirilecek.
-3. Teknoloji kesinleştirilip kodlamaya geçilecek.
+## 6. Onaylanan Taslaklar
+
+### 6.1 Genel Paylaştırma Cetveli (PDF, A4 yatay)
+Sağ üst MT logosu; başlık (mahkeme/memurluk, esas no, satış tarihi, istinaf eden). Bölümler:
+- A) Kalemler: sıra, kalem, alıcı, ihale bedeli (KDV hariç).
+- B) Ortak kesintiler: ilam harcı, onama harcı (istinaf eden), mahkeme vekâlet, memurluk vekâlet, yargılama masrafı, memurluk masrafı, tapu satış harcı (kalem bazında).
+- C) Paylaştırma: paydaş, kalem bazında brüt, toplam brüt, ortak masraf, tapu harcı, onama harcı, veraset vergisi, icra borcu, net ödenecek.
+- D) İcra dairesine gönderilecekler: paydaş, daire, dosya no, IBAN, tutar.
+- E) Bilgi (ödemeden düşülmez): kalem, bedel, KDV oranı ve tutarı, damga (‰5,69), alıcı paydaşsa muaf pay.
+- Kontrol satırı: brüt toplam = net + kesintiler + icra.
+- Sağ altta imza görseli (iki satır altta), altında ad/unvan/sicil.
+- Çok kalem/paydaşta sığmazsa kalem bazlı sayfalara bölünür.
+
+### 6.2 Kişisel Tevzi Tablosu (paydaş başına bir sayfa)
+Logo, dosya bilgisi, paydaş adı; kalem bazlı pay ve brüt tutar; kendisine düşen masraf ve harçlar; şahsi kalemler (veraset, icra); net ödenecek. Başka paydaşın bilgisi yok. Sağ altta imza.
+
+### 6.3 Ekranlar
+1. Dosya listesi: arama, yeni dosya, durum (taslak/kesinleşti).
+2. Sihirbaz: Dosya, Kalemler (KDV oranı açılır liste), Paydaşlar (pay tablosu, mirasçı alt satırı, toplam pay kontrolü), Masraflar, Şahsi kalemler.
+3. Önizleme: cetvel, KDV/damga bilgi paneli, kontrol toplamı, uyarılar.
+4. Çıktı: PDF cetvel, PDF kişisel tevzi (tümü/seçili), icra yazıları, Word taslak.
+5. Ayarlar: oranlar, KDV listesi, damga, memur bilgisi, logo/imza yükleme.
+
+## 7. Sıradaki Adımlar
+1. Metin kalıpları (icra yazısı, antet) netleştirilecek.
+2. Teknoloji kesinleştirilip kodlamaya geçilecek.
