@@ -37,7 +37,8 @@ Durum: Planlama tamamlandı, kodlama başlamadı.
 ## 5. Çıktılar
 - Genel paylaştırma cetveli.
 - Kişisel tevzi tablosu (paydaş sadece kendi payını ve masraflarını görür; diğerlerinin bilgisi yok).
-- İcra dairesi yazısı / ödeme belgesi.
+- İcra dairesi müzekkeresi (bkz. 6.4).
+- Banka ödeme listesi ve hesap açma talebi (bkz. 6.5).
 - Nihai çıktı PDF: sağ üstte MT logosu, sağ altta satış memuru imzası (son satırdan iki satır aşağıda). Logo ve imza sayfaya gömülür, düzenleme kilitlenir.
 - Word: imzasız taslak (Word'de silinmezlik garanti edilemez).
 
@@ -64,6 +65,18 @@ Logo, dosya bilgisi, paydaş adı; kalem bazlı pay ve brüt tutar; kendisine d�
 4. Çıktı: PDF cetvel, PDF kişisel tevzi (tümü/seçili), icra yazıları, Word taslak.
 5. Ayarlar: oranlar, KDV listesi, damga, memur bilgisi, logo/imza yükleme.
 
+### 6.4 İcra Dairesi Müzekkeresi
+- Antet: sağ üst MT logosu; T.C. / mahkeme adı / Satış Memurluğu (Ayarlar'dan).
+- Sayı elle girilir. Konu: paylaştırma bedelinin gönderilmesi.
+- Muhatap: icra müdürlüğü, ilgi: icra esas no.
+- Metin: ortaklığın giderilmesi dosyasında satışı yapılan kalemlerden borçlu (ad, TC) adına düşen paydan, ilgi dosyadaki borç (borç tutarı yazılır) için ... TL'nin müdürlük IBAN hesabına gönderilmiş olduğu, bilgi edinilmesi rica edilir.
+- Ödeme tarihi, dekont no alanları. Sağ altta imza.
+
+### 6.5 Banka Ödemesi
+- Paydaşlara ödeme bankadan yapılır; paydaş imzası/ödeme belgesi gerekmez.
+- Paydaş kaydında IBAN alanı isteğe bağlıdır. IBAN'ı olmayan paydaşlar listelenir ve bankadan hesap açılması talep edilir (hesap açma talebi yazısı çıktısı).
+- Banka ödeme listesi: paydaş, TC, IBAN, net tutar.
+
 ## 7. Sıradaki Adımlar
-1. Metin kalıpları (icra yazısı, antet) netleştirilecek.
+1. Hesap akışı için örnek senaryo ile test verisi hazırlanacak.
 2. Teknoloji kesinleştirilip kodlamaya geçilecek.
