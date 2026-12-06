@@ -113,7 +113,7 @@ for k, v in kalemler.items():
     bilgi[k] = dict(
         muaf=muaf,
         kdv=int(kdv_taban * v["kdv"]),
-        damga=round(kdv_taban * DAMGA),
+        damga=round(F(v["bedel"]) * DAMGA),  # muafiyet yok, tam bedel
     )
 
 # ---- ÇIKTI ----
@@ -131,7 +131,7 @@ for p in kisiler:
           f"{fmt(onama[p]):>10}{fmt(veraset.get(p, 0)):>10}{fmt(r['icraya']):>14}{fmt(r['net']):>15}")
 print("\n== BİLGİ (düşülmez) ==")
 for k, b in bilgi.items():
-    print(k, "muaf pay:", b["muaf"], "KDV:", fmt(b["kdv"]), "Damga:", fmt(b["damga"]))
+    print(k, "KDV muaf pay:", b["muaf"], "KDV:", fmt(b["kdv"]), "Damga (muafiyetsiz):", fmt(b["damga"]))
 
 # ---- KONTROL ----
 toplam_net = sum(r["net"] for r in sonuc.values())

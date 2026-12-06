@@ -24,7 +24,7 @@ Durum: Planlama tamamlandı, kodlama başlamadı.
 6. İcra borcu varsa pay (borç kadar) icra dairesine gider; borç payı aşarsa pay tamamen gider; fazla kalırsa şahsa ödenir. Birden fazla borç olsa da tek icra dairesine gönderilir, dağıtım dairenin işidir. Alacaklı sıralaması hesaplanmaz.
 7. Kuruş yuvarlama farkı en küçük paya eklenir.
 8. KDV (sadece bilgi amaçlı): oran kalem bazında seçilir (%0, 1, 8, 10, 18, 20). İhale bedeli KDV hariç girilir, KDV üstüne eklenir. Alıcı öder, maliye veznesine yatırılır; paylaştırmadan düşülmez. Alıcı paydaşsa kendi payı oranında KDV hesaplanmaz. Taşınmaz ve araç için aynı seçim.
-9. Damga vergisi (sadece bilgi amaçlı): ihale bedeli üzerinden binde 5,69 (Ayarlar'dan değiştirilebilir). KDV ile aynı şartlar: alıcıya ait, paylaştırmadan düşülmez, alıcı paydaşsa kendi payı oranında hesaplanmaz.
+9. Damga vergisi (sadece bilgi amaçlı): ihale bedeli üzerinden binde 5,69 (Ayarlar'dan değiştirilebilir). İhale alıcısı öder, paylaştırmadan düşülmez. KDV'den farklı olarak alıcı paydaş için muafiyet yoktur; toplam ihale bedeli üzerinden hesaplanır.
 10. KDV ve damga vergisi ekranda ve cetvelde ayrı satır olarak, hesap dökümüyle gösterilir (teftiş kontrolü için).
 
 ## 4. Ekranlar
@@ -50,7 +50,7 @@ Sağ üst MT logosu; başlık (mahkeme/memurluk, esas no, satış tarihi, istina
 - B) Ortak kesintiler: ilam harcı, onama harcı (istinaf eden), mahkeme vekâlet, memurluk vekâlet, yargılama masrafı, memurluk masrafı, tapu satış harcı (kalem bazında).
 - C) Paylaştırma: paydaş, kalem bazında brüt, toplam brüt, ortak masraf, tapu harcı, onama harcı, veraset vergisi, icra borcu, net ödenecek.
 - D) İcra dairesine gönderilecekler: paydaş, daire, dosya no, IBAN, tutar.
-- E) Bilgi (ödemeden düşülmez): kalem, bedel, KDV oranı ve tutarı, damga (‰5,69), alıcı paydaşsa muaf pay.
+- E) Bilgi (ödemeden düşülmez): kalem, bedel, KDV oranı ve tutarı, damga (‰5,69, muafiyetsiz, toplam bedel üzerinden).
 - Kontrol satırı: brüt toplam = net + kesintiler + icra.
 - Sağ altta imza görseli (iki satır altta), altında ad/unvan/sicil.
 - Çok kalem/paydaşta sığmazsa kalem bazlı sayfalara bölünür.
