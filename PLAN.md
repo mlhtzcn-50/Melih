@@ -1,6 +1,6 @@
 # Paylaştırma Programı – Plan (Sulh Hukuk Mahkemesi Satış Memurluğu, İzale-i Şuyu)
 
-Durum: Planlama tamamlandı, kodlama başlamadı.
+Durum: Sürüm 1.0 kodlandı (Electron + SQLite/sql.js). Ayrıntı: README.md.
 
 ## 1. Kapsam
 - Sadece ortaklığın giderilmesi (izale-i şuyu) satışları.
@@ -77,6 +77,14 @@ Logo, dosya bilgisi, paydaş adı; kalem bazlı pay ve brüt tutar; kendisine d�
 - Paydaş kaydında IBAN alanı isteğe bağlıdır. IBAN'ı olmayan paydaşlar listelenir ve bankadan hesap açılması talep edilir (hesap açma talebi yazısı çıktısı).
 - Banka ödeme listesi: paydaş, TC, IBAN, net tutar.
 
-## 7. Sıradaki Adımlar
-1. Hesap akışı örnek senaryo ile denendi (`ornek/senaryo.py`): kontrol toplamı tuttu. Kabuller: sıra = masraf, tapu harcı, onama, veraset, sonra icra; kuruş farkı en küçük paya.
-2. Teknoloji kesinleştirilip kodlamaya geçilecek.
+## 7. Uygulama Kararları (v1.0)
+- Electron, özel başlık çubuğu (standart Windows çerçevesi yok), 7 tema: Gece, Grafit, Okyanus, Bordo, Zümrüt, Gündüz, Kum.
+- Veri: sql.js (SQLite, derleme gerektirmez), kullanıcı veri klasöründe tek dosya; yedek al/yükle.
+- İmzalı PDF: AES-256 şifreli, sahip parolası rastgele ve saklanmaz; düzenleme/not ekleme kapalı, yazdırma/kopyalama açık.
+- Word taslak: imzasız, logosuz, HTML tabanlı .doc.
+- Kesinleştir: dosyayı düzenlemeye kilitler (hatalar varken kesinleşmez); kilit açılabilir.
+- Hatalar (pay toplamı ≠ 1, eksik mirasçı vb.) giderilmeden imzalı PDF alınamaz.
+- Windows exe: GitHub Actions (windows-latest) ile kurulum + taşınabilir sürüm.
+
+## 8. Sıradaki Adımlar
+1. Kullanıcı gerçek bir dosyayla deneyecek, geri bildirime göre düzeltme.

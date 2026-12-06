@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="gece">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; frame-src 'self' data: about:; script-src 'self'">
+  <title>Paylaştırma</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="baslik-cubugu">
+    <div class="marka"><div class="marka-logo">P</div>Paylaştırma <small>· İzale-i Şuyu Satış Memurluğu</small></div>
+    <div class="bosluk"></div>
+    <div class="tema-secici" id="temaSecici"></div>
+    <div class="pencere-dugmeleri">
+      <button id="pKucult" title="Simge durumuna küçült"><svg width="10" height="10"><path d="M0 5h10" stroke="currentColor"/></svg></button>
+      <button id="pBuyut" title="Ekranı kapla"><svg width="10" height="10"><rect x=".5" y=".5" width="9" height="9" fill="none" stroke="currentColor"/></svg></button>
+      <button id="pKapat" class="kapat" title="Kapat"><svg width="10" height="10"><path d="M0 0l10 10M10 0L0 10" stroke="currentColor"/></svg></button>
+    </div>
+  </div>
+  <div class="uygulama">
+    <nav class="yan" id="yan"></nav>
+    <main class="icerik" id="icerik"></main>
+  </div>
+  <script src="../shared/engine.js"></script>
+  <script src="../shared/belgeler.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

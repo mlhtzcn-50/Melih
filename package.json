@@ -1,0 +1,45 @@
+{
+  "name": "paylastirma",
+  "productName": "Paylaştırma",
+  "version": "1.0.0",
+  "description": "Sulh Hukuk Mahkemesi Satış Memurluğu - İzale-i Şuyu paylaştırma programı",
+  "main": "src/main/main.js",
+  "author": "Satış Memurluğu",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win nsis portable"
+  },
+  "build": {
+    "appId": "tr.satismemurlugu.paylastirma",
+    "productName": "Paylaştırma",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Paylaştırma"
+    },
+    "portable": {
+      "artifactName": "Paylastirma-Tasinabilir-${version}.exe"
+    }
+  },
+  "dependencies": {
+    "@cantoo/pdf-lib": "^2.11.1",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}
