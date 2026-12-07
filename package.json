@@ -17,9 +17,11 @@
     "productName": "Paylaştırma",
     "files": [
       "src/**/*",
+      "assets/**/*",
       "package.json"
     ],
     "win": {
+      "icon": "assets/mt-logo.png",
       "target": [
         "nsis",
         "portable"

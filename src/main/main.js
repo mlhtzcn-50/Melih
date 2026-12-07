@@ -18,6 +18,7 @@ function pencereOlustur() {
     backgroundColor: '#0f1220',
     show: false,
     title: 'Paylaştırma',
+    icon: path.join(__dirname, '..', '..', 'assets', 'mt-logo.png'),
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
       contextIsolation: true,
@@ -103,6 +104,7 @@ function ipcKur() {
 
   ipcMain.handle('ayar:getir', () => db.ayarGetir());
   ipcMain.handle('ayar:kaydet', (_e, a) => db.ayarKaydet(a));
+  ipcMain.handle('ayar:hazirLogo', () => `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '..', '..', 'assets', 'mt-logo.png')).toString('base64')}`);
   ipcMain.handle('ayar:resimSec', async () => {
     const r = await dialog.showOpenDialog(pencere, {
       title: 'Resim seç', properties: ['openFile'],

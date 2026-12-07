@@ -19,6 +19,7 @@ contextBridge.exposeInMainWorld('api', {
     getir: cagir('ayar:getir'),
     kaydet: cagir('ayar:kaydet'),
     resimSec: cagir('ayar:resimSec'),
+    hazirLogo: cagir('ayar:hazirLogo'),
   },
   cikti: {
     pdf: cagir('cikti:pdf'),

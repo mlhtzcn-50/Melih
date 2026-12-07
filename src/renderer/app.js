@@ -406,7 +406,7 @@ function onizlemeYenile() {
 function ayarlarCiz() {
   const a = S.ayar;
   const resim = (anahtar, ad) => `<div class="alan"><label>${ad}</label><div class="resim-kutu">${a[anahtar] ? `<img src="${a[anahtar]}">` : '<span>Yüklenmedi</span>'}</div>
-<div style="display:flex;gap:8px"><button class="dugme kucuk" data-a="resimSec" data-k="${anahtar}">Yükle</button>${a[anahtar] ? `<button class="dugme kucuk tehlike" data-a="resimKaldir" data-k="${anahtar}">Kaldır</button>` : ''}</div></div>`;
+<div style="display:flex;gap:8px"><button class="dugme kucuk" data-a="resimSec" data-k="${anahtar}">Yükle</button>${anahtar === 'logo' ? '<button class="dugme kucuk" data-a="hazirLogo">Hazır MT logosunu kullan</button>' : ''}${a[anahtar] ? `<button class="dugme kucuk tehlike" data-a="resimKaldir" data-k="${anahtar}">Kaldır</button>` : ''}</div></div>`;
   return `<div><div class="ust-satir"><div><h1>Ayarlar</h1><div class="alt-yazi">Kurum, satış memuru, oranlar ve görünüm. Değişiklikler otomatik kaydedilir.</div></div></div>
 <div class="kart"><div class="kart-baslik"><h2>Kurum Bilgileri</h2></div><div class="izgara i2">
 ${alan('Mahkeme Adı (antette)', 'mahkeme.adi', { kok: 'ay', yer: 'ANKARA 5. SULH HUKUK MAHKEMESİ' })}${alan('Birim Adı', 'mahkeme.memurluk', { kok: 'ay', yer: 'SATIŞ MEMURLUĞU' })}
@@ -521,6 +521,7 @@ const EYLEM = {
     if (f) bildir(`${belgeler.length} PDF kaydedildi`);
   },
   async resimSec(el) { const v = await api.ayar.resimSec(); if (v) { S.ayar[el.dataset.k] = v; ayarKayitPlanla(); ciz(); } },
+  async hazirLogo() { S.ayar.logo = await api.ayar.hazirLogo(); ayarKayitPlanla(); ciz(); },
   resimKaldir(el) { S.ayar[el.dataset.k] = ''; ayarKayitPlanla(); ciz(); },
   async yedekAl() { if (await api.yedek.al()) bildir('Yedek alındı'); },
   async yedekYukle() {
